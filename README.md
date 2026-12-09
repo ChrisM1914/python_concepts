@@ -16,6 +16,10 @@ Open a terminal in the repo folder and run any script:
 - [presidents_names.py](presidents_names.py): Prints the first ten presidents and
   their terms using a for loop and a while loop. Last names starting with "A"
   get an asterisk.
+
+<img width="774" height="485" alt="Screenshot_1" src="https://github.com/user-attachments/assets/e459cb6b-240e-4298-83be-a4c5bad7c725" />
+<img width="762" height="485" alt="Screenshot_2" src="https://github.com/user-attachments/assets/783566da-4fc1-4c1d-bcc1-25bf1ad5def7" />
+  
 - [president_lookup.py](president_lookup.py): Looks up one of the ten presidents
   by number (1-10) using try/except to handle bad input and numbers that are out
   of range.
