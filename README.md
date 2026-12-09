@@ -29,6 +29,9 @@ Open a terminal in the repo folder and run any script:
 - [string_tools.py](string_tools.py): Asks for a sentence, then recreates it
   (reverse, uppercase, title case) and analyzes it (word count, substring count, 
   palindrome detection).
+
+<img width="766" height="505" alt="image" src="https://github.com/user-attachments/assets/5be1270e-6790-4890-80db-ec22ef830b0c" />
+  
 - [age_checker.py](age_checker.py): Asks for an age (integer) and a height in
   feet (float), it prompts until both are valid.
 
