@@ -35,6 +35,8 @@ Open a terminal in the repo folder and run any script:
 - [age_checker.py](age_checker.py): Asks for an age (integer) and a height in
   feet (float), it prompts until both are valid.
 
+  <img width="381" height="647" alt="image" src="https://github.com/user-attachments/assets/7b467620-4f63-49c3-87d7-78131dd90617" />
+
 ## Assumptions
 - Number must be between 1-10.
 - Year must be 1789-1845; minimum term length must be 0-8 years.
