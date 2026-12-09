@@ -23,6 +23,9 @@ Open a terminal in the repo folder and run any script:
 - [president_lookup.py](president_lookup.py): Looks up one of the ten presidents
   by number (1-10) using try/except to handle bad input and numbers that are out
   of range.
+  
+<img width="776" height="361" alt="image" src="https://github.com/user-attachments/assets/ed69759d-fd15-4958-8697-0ac96745de52" />
+  
 - [string_tools.py](string_tools.py): Asks for a sentence, then recreates it
   (reverse, uppercase, title case) and analyzes it (word count, substring count, 
   palindrome detection).
